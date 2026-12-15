@@ -102,9 +102,10 @@
   <text x="116" y="212" font-size="74" font-weight="600" letter-spacing="-1.5" fill="url(#nameGrad)">Sergey Bar</text>
   <path d="M118 240H558" stroke="url(#rule)" stroke-width="1.4"/>
   <text x="118" y="282" font-size="20.5" fill="#A8B6C8">I break complex systems before they break in the real world.</text>
-  <text x="118" y="316" class="mono" font-size="13" letter-spacing="2.4" fill="#64748B">5 YEARS IN QA  ·  DEFENCE  ·  METROLOGY  ·  SECURITY</text>
+  <text x="118" y="316" class="mono" font-size="14" letter-spacing="2.2" fill="#6B7C94">5 YEARS IN QA  ·  DEFENCE  ·  METROLOGY  ·  SECURITY</text>
 
   <rect width="1280" height="400" filter="url(#grain)" opacity="0.5"/>
 </svg>
+
 
 
