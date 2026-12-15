@@ -115,7 +115,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 ## GitHub, measured
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sergey-Bar&show_icons=true&include_all_commits=true&count_private=true&hide=stars&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=34D399&text_color=CBD5E1&bg_color=0B1220&card_width=480" alt="GitHub stats: commits, pull requests, issues and repositories contributed to" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sergey-Bar&show_icons=true&count_private=true&hide=stars&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=34D399&text_color=CBD5E1&bg_color=0B1220&card_width=480" alt="GitHub stats: commits, pull requests, issues and repositories contributed to" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sergey-Bar&layout=compact&langs_count=8&hide=html,css,scss,shell&hide_border=true&title_color=22D3EE&text_color=CBD5E1&bg_color=0B1220&card_width=420" alt="Top languages" />
 </p>
 
@@ -165,6 +165,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <img width="100%" src="./assets/footer.svg" alt="Quality is a decision. Make it with evidence." />
 
 </div>
+
 
 
 
