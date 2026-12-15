@@ -10,14 +10,14 @@ From the first test strategy to the final release gate — defence, semiconducto
 
 <br/>
 
-<a href="https://www.linkedin.com/in/sergeybar"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
-<a href="https://sergey-bar.github.io/"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=githubpages&logoColor=22D3EE" alt="Portfolio" /></a>
-<a href="mailto:Sergeybaris@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
-<a href="https://www.npmjs.com/package/mjolnir-qa"><img src="https://img.shields.io/badge/npm-0B1220?style=for-the-badge&logo=npm&logoColor=22D3EE" alt="npm package" /></a>
+<a href="https://www.linkedin.com/in/sergeybar"><img src="https://img.shields.io/badge/LinkedIn-0E7490?style=for-the-badge&logo=linkedin&logoColor=E2E8F0" alt="LinkedIn" /></a>
+<a href="https://sergey-bar.github.io/"><img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=githubpages&logoColor=E2E8F0" alt="Portfolio" /></a>
+<a href="mailto:Sergeybaris@gmail.com"><img src="https://img.shields.io/badge/Email-0E7490?style=for-the-badge&logo=gmail&logoColor=E2E8F0" alt="Email" /></a>
+<a href="https://www.npmjs.com/package/mjolnir-qa"><img src="https://img.shields.io/badge/npm-0E7490?style=for-the-badge&logo=npm&logoColor=E2E8F0" alt="npm package" /></a>
 
 <br/>
 
-<sub><a href="#by-the-numbers"><kbd>Proof</kbd></a> &nbsp;<a href="#shipped"><kbd>Shipped</kbd></a> &nbsp;<a href="#track-record"><kbd>Track record</kbd></a> &nbsp;<a href="#toolbox"><kbd>Toolbox</kbd></a> &nbsp;<a href="#github-measured"><kbd>GitHub</kbd></a> &nbsp;<a href="#right-now"><kbd>Right now</kbd></a></sub>
+<a href="#by-the-numbers"><b>Proof</b></a> &nbsp;·&nbsp; <a href="#shipped"><b>Shipped</b></a> &nbsp;·&nbsp; <a href="#track-record"><b>Track record</b></a> &nbsp;·&nbsp; <a href="#toolbox"><b>Toolbox</b></a> &nbsp;·&nbsp; <a href="#github-measured"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="#right-now"><b>Right now</b></a>
 
 </div>
 
@@ -165,6 +165,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <img width="100%" src="./assets/footer.svg" alt="Quality is a decision. Make it with evidence." />
 
 </div>
+
 
 
 
