@@ -161,7 +161,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sergey-Bar&bg_color=0B1220&color=94A3B8&line=22D3EE&point=34D399&area=true&area_color=0E7490&hide_border=true&radius=8&custom_title=Contribution%20activity" alt="Contribution activity over the last 12 months" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sergey-Bar&bg_color=0B1220&color=94A3B8&line=22D3EE&point=34D399&area=true&area_color=0E7490&hide_border=true&radius=8&custom_title=Contribution%20activity" alt="Contribution activity over the last 12 months" />
 </p>
 
 <p align="center">
