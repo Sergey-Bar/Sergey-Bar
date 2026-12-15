@@ -2,7 +2,7 @@
 
 <img width="100%" src="./assets/hero.svg" alt="Sergey Bar — QA Tech Lead and AI Automation Engineer. I break complex systems before they break in the real world." />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1400&color=22D3EE&center=true&vCenter=true&width=780&height=42&lines=Most+teams+test+software.+I+make+sure+it+deserves+to+ship.;Verification+you+can+audit%2C+not+a+green+check+mark.;Playwright+%C2%B7+pytest+%C2%B7+TypeScript+%C2%B7+C%23" alt="Rotating tagline: most teams test software; I make sure it deserves to ship" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=22D3EE&center=true&vCenter=true&width=860&height=40&lines=Most+teams+test+software.+I+make+sure+it+deserves+to+ship.;Verification+you+can+audit%2C+not+a+green+check+mark.;I+break+complex+systems+before+they+break+in+the+real+world.;Playwright+%C2%B7+pytest+%C2%B7+TypeScript+%C2%B7+C%23" alt="Rotating tagline: most teams test software; I make sure it deserves to ship" />
 
 **QA Tech Lead & AI Automation Engineer** · Israel · 5 years in QA
 
@@ -89,10 +89,10 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 
 | Period | Role | Impact |
 | :--- | :--- | :--- |
-| 2025 – now | **Senior QA Engineer**<br/><sub>Israeli Air Force · civilian contractor</sub> | Sole quality owner on a security-critical, full-stack data platform. Built strategy, coverage, gates and release criteria from zero. |
+| 2025&nbsp;–&nbsp;now | **Senior QA Engineer**<br/><sub>Israeli Air Force · civilian contractor</sub> | Sole quality owner on a security-critical, full-stack data platform. Built strategy, coverage, gates and release criteria from zero. |
 | 2025 | **QA Engineer**<br/><sub>Nova</sub> | Semiconductor metrology and process control for tier-1 fabs. RabbitMQ microservices, full defect traceability in Azure DevOps. |
-| 2022 – 2025 | **QA Tech Lead & Scrum Master**<br/><sub>Teledyne FLIR</sub> | Led 4 QA engineers across 12+ product lines. 4 releases, 0 critical defects, +40% stability, +20% faster triage. |
-| 2021 – 2022 | **Junior QA Engineer**<br/><sub>Enabley</sub> | First QA hire on a 1M-user platform. Wrote the first test plans, bug standard and REST/GraphQL coverage. |
+| 2022&nbsp;–&nbsp;2025 | **QA Tech Lead & Scrum Master**<br/><sub>Teledyne FLIR</sub> | Led 4 QA engineers across 12+ product lines. 4 releases, 0 critical defects, +40% stability, +20% faster triage. |
+| 2021&nbsp;–&nbsp;2022 | **Junior QA Engineer**<br/><sub>Enabley</sub> | First QA hire on a 1M-user platform. Wrote the first test plans, bug standard and REST/GraphQL coverage. |
 
 <p align="center"><sub><b>Languages</b> Hebrew (native) · English (fluent) · Russian (conversational) &nbsp;·&nbsp; <b>Education</b> QA Engineering (SVCollege) · Project Management (Elevation)</sub></p>
 
@@ -165,5 +165,6 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <img width="100%" src="./assets/footer.svg" alt="Quality is a decision. Make it with evidence." />
 
 </div>
+
 
 
