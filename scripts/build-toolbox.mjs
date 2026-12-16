@@ -1,12 +1,41 @@
 ﻿import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
-const DEVICON = (name) =>
-  `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${name}/${name}-original.svg`;
+const DEVICON = (name, file = `${name}-original`) =>
+  `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${name}/${file}.svg`;
 const SIMPLE = (name) => `https://cdn.simpleicons.org/${name}`;
 const LOBE = (name) =>
   `https://unpkg.com/@lobehub/icons-static-svg@latest/icons/${name}.svg`;
 
 const groups = {
+  languages: [
+    ["TypeScript", DEVICON("typescript")],
+    ["JavaScript", DEVICON("javascript")],
+    ["Python", DEVICON("python")],
+    ["C#", DEVICON("csharp")],
+    ["Java", DEVICON("java")],
+    ["Node.js", DEVICON("nodejs")],
+    ["Bash", DEVICON("bash")],
+    ["PowerShell", DEVICON("powershell")],
+    ["HTML", DEVICON("html5")],
+    ["CSS", DEVICON("css3")],
+  ],
+  platform: [
+    ["PostgreSQL", DEVICON("postgresql")],
+    ["RabbitMQ", DEVICON("rabbitmq")],
+    ["GraphQL", DEVICON("graphql", "graphql-plain")],
+    ["Docker", DEVICON("docker")],
+    ["Kubernetes", DEVICON("kubernetes")],
+    ["Jenkins", DEVICON("jenkins")],
+    ["GitHub Actions", SIMPLE("githubactions")],
+    ["Git", DEVICON("git")],
+    ["Linux", DEVICON("linux")],
+    ["Windows", DEVICON("windows8")],
+    ["Azure", DEVICON("azure")],
+    ["Azure DevOps", DEVICON("azuredevops")],
+    ["AWS", DEVICON("amazonwebservices")],
+    ["GCP", DEVICON("googlecloud")],
+    ["VS Code", DEVICON("vscode", "vscode-original")],
+  ],
   test: [
     ["Playwright", DEVICON("playwright")],
     ["pytest", DEVICON("pytest")],
@@ -19,19 +48,19 @@ const groups = {
     ["JUnit", DEVICON("junit")],
   ],
   debug: [
-    ["JetBrains dotMemory and dotTrace", SIMPLE("jetbrains")],
+    ["JetBrains", SIMPLE("jetbrains")],
     ["Wireshark", SIMPLE("wireshark")],
     ["Chrome DevTools", SIMPLE("googlechrome")],
     ["Sentry", SIMPLE("sentry")],
   ],
   ai: [
     ["Claude Code", SIMPLE("claude")],
-    ["OpenAI Codex", LOBE("openai")],
+    ["Codex", LOBE("openai")],
     ["Kiro", LOBE("kiro")],
     ["Kilo Code", LOBE("kilocode")],
     ["OpenCode", SIMPLE("opencode")],
     ["Ollama", SIMPLE("ollama")],
-    ["Model Context Protocol", SIMPLE("modelcontextprotocol")],
+    ["Hermes", LOBE("hermesagent")],
   ],
 };
 
@@ -57,10 +86,14 @@ const loadIcon = async (url) => {
   throw lastError;
 };
 
+const columns = 4;
+const cellW = 104;
+const cellH = 70;
 const tile = 46;
-const gap = 8;
-const pad = 6;
 const iconSize = 26;
+const gapX = 10;
+const gapY = 14;
+const pad = 4;
 
 const stripTag = (raw) =>
   raw
@@ -74,7 +107,7 @@ const attr = (raw, name) => {
   return match ? match[1] : null;
 };
 
-const rows = {};
+const fontStack = `"Inter", "Segoe UI", ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif`;
 
 for (const [group, tools] of Object.entries(groups)) {
   const icons = [];
@@ -86,32 +119,37 @@ for (const [group, tools] of Object.entries(groups)) {
     icons.push({ label, viewBox, fill, inner: stripTag(raw) });
   }
 
-  const width = icons.length * tile + (icons.length - 1) * gap + pad * 2;
-  const height = tile + pad * 2;
+  const rows = Math.ceil(icons.length / columns);
+  const width = columns * cellW + (columns - 1) * gapX + pad * 2;
+  const height = rows * cellH + (rows - 1) * gapY + pad * 2;
 
   const body = icons
     .map((icon, index) => {
+      const col = index % columns;
+      const row = Math.floor(index / columns);
+      const cx = pad + col * (cellW + gapX);
+      const cy = pad + row * (cellH + gapY);
       const [vx, vy, vw] = icon.viewBox.split(/\s+/).map(Number);
       const scale = iconSize / vw;
-      const x = pad + index * (tile + gap);
-      const y = pad;
-      const offset = (tile - vw * scale) / 2;
+      const tileX = cx + (cellW - tile) / 2;
+      const iconOffset = (tile - vw * scale) / 2;
       return `  <g>
     <title>${icon.label}</title>
-    <rect x="${x}" y="${y}" width="${tile}" height="${tile}" rx="12" fill="#EFF3F9"/>
-    <g transform="translate(${x + offset} ${y + offset}) scale(${scale}) translate(${-vx} ${-vy})" fill="${icon.fill}">${icon.inner}</g>
+    <rect x="${tileX}" y="${cy}" width="${tile}" height="${tile}" rx="12" fill="#FFFFFF"/>
+    <g transform="translate(${tileX + iconOffset} ${cy + iconOffset}) scale(${scale}) translate(${-vx} ${-vy})" fill="${icon.fill}">${icon.inner}</g>
+    <text x="${cx + cellW / 2}" y="${cy + tile + 17}" text-anchor="middle" font-family='${fontStack}' font-size="11" fill="#A9B8CC">${icon.label}</text>
   </g>`;
     })
     .join("\n");
 
-  rows[group] = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${tools.map(([label]) => label).join(", ")}">
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${tools.map(([label]) => label).join(", ")}">
   <title>${tools.map(([label]) => label).join(", ")}</title>
 ${body}
 </svg>
 `;
+  writeFileSync(`assets/tools-${group}.svg`, svg, "utf8");
+  console.log(`assets/tools-${group}.svg (${width}x${height}, ${icons.length} icons)`);
 }
 
-writeFileSync("assets/tools-test.svg", rows.test, "utf8");
-writeFileSync("assets/tools-debug.svg", rows.debug, "utf8");
-writeFileSync("assets/tools-ai.svg", rows.ai, "utf8");
-console.log("wrote assets/tools-test.svg, tools-debug.svg, tools-ai.svg");
+
+

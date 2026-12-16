@@ -98,19 +98,15 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 
 ## Toolbox
 
-**Languages and runtime**
+**Languages and runtime**<br/><img src="./assets/tools-languages.svg" alt="TypeScript, JavaScript, Python, C#, Java, Node.js, Bash, PowerShell, HTML and CSS" />
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,java,nodejs,bash,powershell,html,css&theme=dark&perline=10" alt="TypeScript, JavaScript, Python, C#, Java, Node.js, Bash, PowerShell, HTML, CSS" />
-
-**Platform and delivery**
-
-<img src="https://skillicons.dev/icons?i=postgres,rabbitmq,graphql,docker,kubernetes,jenkins,githubactions,git,linux,windows,azure,azuredevops,aws,gcp,vscode&theme=dark&perline=15" alt="PostgreSQL, RabbitMQ, GraphQL, Docker, Kubernetes, Jenkins, GitHub Actions, Git, Linux, Windows, Azure, Azure DevOps, AWS, GCP, VS Code" />
+**Platform and delivery**<br/><img src="./assets/tools-platform.svg" alt="PostgreSQL, RabbitMQ, GraphQL, Docker, Kubernetes, Jenkins, GitHub Actions, Git, Linux, Windows, Azure, Azure DevOps, AWS, GCP and VS Code" />
 
 **Test and quality**<br/><img src="./assets/tools-test.svg" alt="Playwright, pytest, Vitest, Appium, k6, OWASP ZAP, Stryker, Postman and JUnit" />
 
 **Debugging and performance**<br/><img src="./assets/tools-debug.svg" alt="JetBrains dotMemory and dotTrace, Wireshark, Chrome DevTools and Sentry" />
 
-**AI engineering**<br/><img src="./assets/tools-ai.svg" alt="Claude Code, OpenAI Codex, Kiro, Kilo Code, OpenCode, Ollama and Model Context Protocol" />
+**AI engineering**<br/><img src="./assets/tools-ai.svg" alt="Claude Code, Codex, Kiro, Kilo Code, OpenCode, Ollama and Hermes" />
 
 ## GitHub, measured
 
@@ -156,7 +152,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <details>
 <summary><sub>How this profile is built</sub></summary>
 
-<sub>Hero, metrics, footer and the tool icon strips are hand-built SVGs in <code>assets/</code>; the strips are generated from Devicon, Simple Icons and LobeHub brand marks by <code>scripts/build-toolbox.mjs</code>. Cards: github-readme-stats. Streak: streak-stats. Activity: github-readme-activity-graph (Cloudflare-hosted). Icons: skillicons.dev and shields.io. The 3D calendar and snake are regenerated nightly by GitHub Actions in this repository. Numbers are live badges unless stated otherwise.</sub>
+<sub>Hero, metrics, footer and the tool icon strips are hand-built SVGs in <code>assets/</code>; the strips are generated from Devicon, Simple Icons and LobeHub brand marks by <code>scripts/build-toolbox.mjs</code>, with white tiles and labels. Cards: github-readme-stats. Streak: streak-stats. Activity: github-readme-activity-graph (Cloudflare-hosted). Icons: brand marks rendered locally; badges via shields.io. The 3D calendar and snake are regenerated nightly by GitHub Actions in this repository. Numbers are live badges unless stated otherwise.</sub>
 
 </details>
 
@@ -165,6 +161,9 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <img width="100%" src="./assets/footer.svg" alt="Quality is a decision. Make it with evidence." />
 
 </div>
+
+
+
 
 
 
