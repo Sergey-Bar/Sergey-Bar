@@ -2,7 +2,7 @@
 
 <img width="100%" src="./assets/hero.svg" alt="Sergey Bar — QA Tech Lead and AI Automation Engineer. I break complex systems before they break in the real world." />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=22D3EE&center=true&vCenter=true&width=860&height=40&lines=Most+teams+test+software.+I+make+sure+it+deserves+to+ship.;Verification+you+can+audit%2C+not+a+green+check+mark.;I+break+complex+systems+before+they+break+in+the+real+world.;Playwright+%C2%B7+pytest+%C2%B7+TypeScript+%C2%B7+C%23" alt="Rotating tagline: most teams test software; I make sure it deserves to ship" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=60A5FA&center=true&vCenter=true&width=860&height=40&lines=Most+teams+test+software.+I+make+sure+it+deserves+to+ship.;Verification+you+can+audit%2C+not+a+green+check+mark.;I+break+complex+systems+before+they+break+in+the+real+world.;Playwright+%C2%B7+pytest+%C2%B7+TypeScript+%C2%B7+C%23" alt="Rotating tagline: most teams test software; I make sure it deserves to ship" />
 
 **QA Tech Lead & AI Automation Engineer** · Israel · 5 years in QA
 
@@ -40,9 +40,9 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
       <p>Audits test suites and CI pipelines, weighs every finding by the evidence behind it, and scores whether a green build deserves belief. <b>79 rules</b>, 73 with a measured false-positive rate.</p>
       <p><code>TypeScript</code> <code>tree-sitter</code> <code>CLI</code> <code>MCP</code></p>
       <p>
-        <a href="https://www.npmjs.com/package/mjolnir-qa"><img src="https://img.shields.io/npm/v/mjolnir-qa?style=flat-square&labelColor=0B1220&color=0E7490&logo=npm&logoColor=E2E8F0" alt="npm version" /></a>
-        <a href="https://www.npmjs.com/package/mjolnir-qa"><img src="https://img.shields.io/npm/dt/mjolnir-qa?style=flat-square&labelColor=0B1220&color=0E7490&logo=npm&logoColor=E2E8F0" alt="npm downloads" /></a>
-        <a href="https://github.com/Sergey-Bar/Mjolnir"><img src="https://img.shields.io/badge/rules-79-0E7490?style=flat-square&labelColor=0B1220" alt="79 rules" /></a>
+        <a href="https://www.npmjs.com/package/mjolnir-qa"><img src="https://img.shields.io/npm/v/mjolnir-qa?style=flat-square&labelColor=070C16&color=2563EB&logo=npm&logoColor=E2E8F0" alt="npm version" /></a>
+        <a href="https://www.npmjs.com/package/mjolnir-qa"><img src="https://img.shields.io/npm/dt/mjolnir-qa?style=flat-square&labelColor=070C16&color=2563EB&logo=npm&logoColor=E2E8F0" alt="npm downloads" /></a>
+        <a href="https://github.com/Sergey-Bar/Mjolnir"><img src="https://img.shields.io/badge/rules-79-2563EB?style=flat-square&labelColor=070C16" alt="79 rules" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -52,9 +52,9 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
       <p>One result model for Playwright, JUnit, Allure, k6 and OWASP ZAP. Gates answer <code>unknown</code> or <code>not_configured</code> instead of quietly passing; flaky tests go to an audited quarantine — set aside, never hidden.</p>
       <p><code>TypeScript</code> <code>Docker</code> <code>JUnit XML</code> <code>SSE</code></p>
       <p>
-        <a href="https://github.com/Sergey-Bar/Lupin/releases"><img src="https://img.shields.io/github/v/release/Sergey-Bar/Lupin?style=flat-square&labelColor=0B1220&color=0E7490&logo=github&logoColor=E2E8F0" alt="latest release" /></a>
-        <a href="https://sergey-bar.github.io/Lupin/"><img src="https://img.shields.io/badge/docs-site-0E7490?style=flat-square&labelColor=0B1220&logo=readthedocs&logoColor=E2E8F0" alt="documentation" /></a>
-        <a href="https://github.com/Sergey-Bar/Lupin/blob/main/LICENSE"><img src="https://img.shields.io/badge/licence-MIT-0E7490?style=flat-square&labelColor=0B1220" alt="MIT licence" /></a>
+        <a href="https://github.com/Sergey-Bar/Lupin/releases"><img src="https://img.shields.io/github/v/release/Sergey-Bar/Lupin?style=flat-square&labelColor=070C16&color=2563EB&logo=github&logoColor=E2E8F0" alt="latest release" /></a>
+        <a href="https://sergey-bar.github.io/Lupin/"><img src="https://img.shields.io/badge/docs-site-2563EB?style=flat-square&labelColor=070C16&logo=readthedocs&logoColor=E2E8F0" alt="documentation" /></a>
+        <a href="https://github.com/Sergey-Bar/Lupin/blob/main/LICENSE"><img src="https://img.shields.io/badge/licence-MIT-2563EB?style=flat-square&labelColor=070C16" alt="MIT licence" /></a>
       </p>
     </td>
   </tr>
@@ -66,9 +66,9 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
       <p>Syncs 18 Israeli banks and card companies daily, with 25+ calculators and pension and investment tools. Hebrew-first RTL, no sign-up, no server — your data never leaves your computer.</p>
       <p><code>Electron</code> <code>React</code> <code>TypeScript</code> <code>Docker</code></p>
       <p>
-        <a href="https://github.com/Sergey-Bar/Penny"><img src="https://img.shields.io/github/stars/Sergey-Bar/Penny?style=flat-square&labelColor=0B1220&color=0E7490&logo=github&logoColor=E2E8F0" alt="GitHub stars" /></a>
-        <a href="https://github.com/Sergey-Bar/Penny"><img src="https://img.shields.io/github/forks/Sergey-Bar/Penny?style=flat-square&labelColor=0B1220&color=0E7490&logo=github&logoColor=E2E8F0" alt="GitHub forks" /></a>
-        <a href="https://github.com/Sergey-Bar/Penny"><img src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Docker-0E7490?style=flat-square&labelColor=0B1220&logo=electron&logoColor=E2E8F0" alt="Windows, macOS and Docker" /></a>
+        <a href="https://github.com/Sergey-Bar/Penny"><img src="https://img.shields.io/github/stars/Sergey-Bar/Penny?style=flat-square&labelColor=070C16&color=2563EB&logo=github&logoColor=E2E8F0" alt="GitHub stars" /></a>
+        <a href="https://github.com/Sergey-Bar/Penny"><img src="https://img.shields.io/github/forks/Sergey-Bar/Penny?style=flat-square&labelColor=070C16&color=2563EB&logo=github&logoColor=E2E8F0" alt="GitHub forks" /></a>
+        <a href="https://github.com/Sergey-Bar/Penny"><img src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Docker-2563EB?style=flat-square&labelColor=070C16&logo=electron&logoColor=E2E8F0" alt="Windows, macOS and Docker" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -78,8 +78,8 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
       <p>Two cases from opposite ends of the job: quality from zero on a security-critical platform, and a 40% stability win on a $30M video platform. Fourteen recommendations from managers and engineers, transcribed as written.</p>
       <p><code>Case studies</code> <code>Recommendations</code> <code>CV on request</code></p>
       <p>
-        <a href="https://sergey-bar.github.io/"><img src="https://img.shields.io/static/v1?label=PORTFOLIO&message=the%20full%20record&color=0E7490&labelColor=0B1220&style=flat-square" alt="Portfolio" /></a>
-        <a href="https://www.linkedin.com/in/sergeybar"><img src="https://img.shields.io/badge/LinkedIn-recommendations-0E7490?style=flat-square&labelColor=0B1220&logo=linkedin&logoColor=E2E8F0" alt="LinkedIn recommendations" /></a>
+        <a href="https://sergey-bar.github.io/"><img src="https://img.shields.io/static/v1?label=PORTFOLIO&message=the%20full%20record&color=2563EB&labelColor=070C16&style=flat-square" alt="Portfolio" /></a>
+        <a href="https://www.linkedin.com/in/sergeybar"><img src="https://img.shields.io/badge/LinkedIn-recommendations-2563EB?style=flat-square&labelColor=070C16&logo=linkedin&logoColor=E2E8F0" alt="LinkedIn recommendations" /></a>
       </p>
     </td>
   </tr>
@@ -165,6 +165,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <img width="100%" src="./assets/footer.svg" alt="Quality is a decision. Make it with evidence." />
 
 </div>
+
 
 
 
