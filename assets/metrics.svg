@@ -2,75 +2,75 @@
   <title id="metricsTitle">By the numbers: 5 years in software QA, 4 major releases with zero critical defects, first QA hire twice, 40 percent stability gain, 20 percent faster triage, 14 LinkedIn recommendations</title>
   <defs>
     <linearGradient id="mBg" x1="0" y1="0" x2="1280" y2="272" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0B1220"/>
-      <stop offset="1" stop-color="#0A1524"/>
+      <stop offset="0" stop-color="#080D18"/>
+      <stop offset="1" stop-color="#060A12"/>
     </linearGradient>
     <linearGradient id="mVal" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F8FAFC"/>
-      <stop offset="1" stop-color="#94A3B8"/>
+      <stop offset="0" stop-color="#F9FBFF"/>
+      <stop offset="1" stop-color="#A3B8D6"/>
     </linearGradient>
-    <linearGradient id="barCyan" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="barGreen" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="barAmber" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F59E0B"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93C5FD"/><stop offset="1" stop-color="#93C5FD" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="barIndigo" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="b4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="b5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="b6" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#818CF8"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="barViolet" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#C084FC"/><stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
     </linearGradient>
     <style>
       text { font-family: "Inter", "Segoe UI", ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif; }
       .mono { font-family: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Consolas, monospace; }
-      .lbl { font-size: 15px; letter-spacing: 1.3px; fill: #93A3BA; }
+      .lbl { font-size: 15px; letter-spacing: 1.3px; fill: #8FA3BF; }
       .val { font-size: 45px; font-weight: 600; letter-spacing: -0.8px; fill: url(#mVal); }
     </style>
   </defs>
 
-  <rect x="0.5" y="0.5" width="1279" height="271" rx="24" fill="url(#mBg)" stroke="#1E293B"/>
+  <rect x="0.5" y="0.5" width="1279" height="271" rx="24" fill="url(#mBg)" stroke="#1B2942"/>
 
   <g>
-    <rect x="24" y="24" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.07"/>
-    <rect x="44" y="48" width="2.5" height="58" rx="1.25" fill="url(#barCyan)"/>
+    <rect x="24" y="24" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <rect x="44" y="48" width="2.5" height="58" rx="1.25" fill="url(#b1)"/>
     <text x="64" y="66" class="mono lbl">SOFTWARE QA</text>
     <text x="62" y="108" class="val">5 yrs</text>
   </g>
   <g>
-    <rect x="440" y="24" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.07"/>
-    <rect x="460" y="48" width="2.5" height="58" rx="1.25" fill="url(#barGreen)"/>
+    <rect x="440" y="24" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <rect x="460" y="48" width="2.5" height="58" rx="1.25" fill="url(#b2)"/>
     <text x="480" y="66" class="mono lbl">RELEASES · CRITICAL DEFECTS</text>
     <text x="478" y="108" class="val">4 · 0</text>
   </g>
   <g>
-    <rect x="856" y="24" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.07"/>
-    <rect x="876" y="48" width="2.5" height="58" rx="1.25" fill="url(#barAmber)"/>
+    <rect x="856" y="24" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <rect x="876" y="48" width="2.5" height="58" rx="1.25" fill="url(#b3)"/>
     <text x="896" y="66" class="mono lbl">FIRST QA HIRE</text>
     <text x="894" y="108" class="val">2×</text>
   </g>
   <g>
-    <rect x="24" y="142" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.07"/>
-    <rect x="44" y="166" width="2.5" height="58" rx="1.25" fill="url(#barGreen)"/>
+    <rect x="24" y="142" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <rect x="44" y="166" width="2.5" height="58" rx="1.25" fill="url(#b4)"/>
     <text x="64" y="184" class="mono lbl">STABILITY AFTER ROOT CAUSE</text>
     <text x="62" y="226" class="val">+40%</text>
   </g>
   <g>
-    <rect x="440" y="142" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.07"/>
-    <rect x="460" y="166" width="2.5" height="58" rx="1.25" fill="url(#barIndigo)"/>
+    <rect x="440" y="142" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <rect x="460" y="166" width="2.5" height="58" rx="1.25" fill="url(#b5)"/>
     <text x="480" y="184" class="mono lbl">FASTER TRIAGE</text>
     <text x="478" y="226" class="val">+20%</text>
   </g>
   <g>
-    <rect x="856" y="142" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.07"/>
-    <rect x="876" y="166" width="2.5" height="58" rx="1.25" fill="url(#barViolet)"/>
+    <rect x="856" y="142" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <rect x="876" y="166" width="2.5" height="58" rx="1.25" fill="url(#b6)"/>
     <text x="896" y="184" class="mono lbl">LINKEDIN RECOMMENDATIONS</text>
     <text x="894" y="226" class="val">14</text>
   </g>
 </svg>
-
-
-

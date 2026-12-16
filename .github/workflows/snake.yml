@@ -1,4 +1,4 @@
-name: Contribution snake
+﻿name: Contribution snake
 
 on:
   schedule:
@@ -18,8 +18,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=%233B82F6&color_dots=%23EBF2FF,%23BFDBFE,%2393C5FD,%2360A5FA,%233B82F6
+            dist/snake-dark.svg?color_snake=%2360A5FA&color_dots=%230B1220,%231E3A8A,%232563EB,%233B82F6,%2393C5FD
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
@@ -27,3 +27,4 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+

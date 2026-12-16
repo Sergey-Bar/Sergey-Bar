@@ -10,10 +10,10 @@ From the first test strategy to the final release gate — defence, semiconducto
 
 <br/>
 
-<a href="https://www.linkedin.com/in/sergeybar"><img src="https://img.shields.io/badge/LinkedIn-0E7490?style=for-the-badge&logo=linkedin&logoColor=E2E8F0" alt="LinkedIn" /></a>
-<a href="https://sergey-bar.github.io/"><img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=githubpages&logoColor=E2E8F0" alt="Portfolio" /></a>
-<a href="mailto:Sergeybaris@gmail.com"><img src="https://img.shields.io/badge/Email-0E7490?style=for-the-badge&logo=gmail&logoColor=E2E8F0" alt="Email" /></a>
-<a href="https://www.npmjs.com/package/mjolnir-qa"><img src="https://img.shields.io/badge/npm-0E7490?style=for-the-badge&logo=npm&logoColor=E2E8F0" alt="npm package" /></a>
+<a href="https://www.linkedin.com/in/sergeybar"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=E2E8F0" alt="LinkedIn" /></a>
+<a href="https://sergey-bar.github.io/"><img src="https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=githubpages&logoColor=E2E8F0" alt="Portfolio" /></a>
+<a href="mailto:Sergeybaris@gmail.com"><img src="https://img.shields.io/badge/Email-1D4ED8?style=for-the-badge&logo=gmail&logoColor=E2E8F0" alt="Email" /></a>
+<a href="https://www.npmjs.com/package/mjolnir-qa"><img src="https://img.shields.io/badge/npm-1D4ED8?style=for-the-badge&logo=npm&logoColor=E2E8F0" alt="npm package" /></a>
 
 <br/>
 
@@ -89,7 +89,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 
 | Period | Role | Impact |
 | :--- | :--- | :--- |
-| 2025&nbsp;–&nbsp;now | **Senior QA Engineer**<br/><sub>Israeli Air Force </sub> | Sole quality owner on a security-critical, full-stack data platform. Built strategy, coverage, gates and release criteria from zero. |
+| 2025&nbsp;–&nbsp;now | **Senior QA Engineer**<br/><sub>Israeli Air Force</sub> | Sole quality owner on a security-critical, full-stack data platform. Built strategy, coverage, gates and release criteria from zero. |
 | 2025 | **QA Engineer**<br/><sub>Nova</sub> | Semiconductor metrology and process control for tier-1 fabs. RabbitMQ microservices, full defect traceability in Azure DevOps. |
 | 2022&nbsp;–&nbsp;2025 | **QA Tech Lead & Scrum Master**<br/><sub>Teledyne FLIR</sub> | Led 4 QA engineers across 12+ product lines. 4 releases, 0 critical defects, +40% stability, +20% faster triage. |
 | 2021&nbsp;–&nbsp;2022 | **Junior QA Engineer**<br/><sub>Enabley</sub> | First QA hire on a 1M-user platform. Wrote the first test plans, bug standard and REST/GraphQL coverage. |
@@ -110,25 +110,25 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 
 **Debugging and performance** — `dotMemory` `dotTrace` `Wireshark` `Chrome DevTools` `Sentry`
 
-**AI engineering** — `Claude Code` `Codex` `Kiro` `Kilo Code` `OpenCode` `Hermes` `MCP` `Ollama` `RAG`
+**AI engineering**<br/><img src="./assets/ai-stack.svg" alt="AI engineering tools: OpenAI Codex, Claude Code, Kiro, Kilo Code, OpenCode, Ollama and Model Context Protocol" />
 
 ## GitHub, measured
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sergey-Bar&show_icons=true&count_private=true&hide=stars&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=34D399&text_color=CBD5E1&bg_color=0B1220&card_width=480" alt="GitHub stats: commits, pull requests, issues and repositories contributed to" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sergey-Bar&layout=compact&langs_count=8&hide=html,css,scss,shell&hide_border=true&title_color=22D3EE&text_color=CBD5E1&bg_color=0B1220&card_width=420" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sergey-Bar&show_icons=true&count_private=true&hide=stars&hide_rank=true&hide_border=true&title_color=60A5FA&icon_color=3B82F6&text_color=CBD5E1&bg_color=070C16&card_width=480" alt="GitHub stats: commits, pull requests, issues and repositories contributed to" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sergey-Bar&layout=compact&langs_count=8&hide=html,css,scss,shell&hide_border=true&title_color=60A5FA&text_color=CBD5E1&bg_color=070C16&card_width=420" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sergey-Bar&hide_border=true&background=0B1220&border=1E293B&stroke=1E293B&ring=22D3EE&fire=F59E0B&currStreakNum=E2E8F0&currStreakLabel=22D3EE&sideNums=E2E8F0&sideLabels=94A3B8&dates=64748B" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=Sergey-Bar&hide_border=true&background=070C16&border=1B2942&stroke=1B2942&ring=3B82F6&fire=60A5FA&currStreakNum=EAF2FF&currStreakLabel=60A5FA&sideNums=EAF2FF&sideLabels=94A3B8&dates=64748B" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sergey-Bar&bg_color=0B1220&color=94A3B8&line=22D3EE&point=34D399&area=true&area_color=0E7490&hide_border=true&radius=8&custom_title=Contribution%20activity" alt="Contribution activity over the last 12 months" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sergey-Bar&bg_color=070C16&color=94A3B8&line=60A5FA&point=BFDBFE&area=true&area_color=1E3A8A&hide_border=true&radius=8&custom_title=Contribution%20activity" alt="Contribution activity over the last 12 months" />
 </p>
 
 <p align="center">
-  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" />
+  <img width="100%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution calendar" />
 </p>
 
 <p align="center">
@@ -156,7 +156,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <details>
 <summary><sub>How this profile is built</sub></summary>
 
-<sub>Hero, metrics and footer are hand-built SVGs in <code>assets/</code>. Cards: github-readme-stats. Streak: streak-stats. Activity: github-readme-activity-graph (Cloudflare-hosted). Icons: skillicons.dev and shields.io. The 3D calendar and snake are regenerated nightly by GitHub Actions in this repository. Numbers are live badges unless stated otherwise.</sub>
+<sub>Hero, metrics, footer and the AI icon strip are hand-built SVGs in <code>assets/</code>; the icons are rendered from LobeHub brand marks by <code>scripts/build-ai-stack.mjs</code>. Cards: github-readme-stats. Streak: streak-stats. Activity: github-readme-activity-graph (Cloudflare-hosted). Icons: skillicons.dev and shields.io. The 3D calendar and snake are regenerated nightly by GitHub Actions in this repository. Numbers are live badges unless stated otherwise.</sub>
 
 </details>
 
@@ -165,6 +165,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <img width="100%" src="./assets/footer.svg" alt="Quality is a decision. Make it with evidence." />
 
 </div>
+
 
 
 
