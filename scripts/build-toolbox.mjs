@@ -107,7 +107,7 @@ const attr = (raw, name) => {
   return match ? match[1] : null;
 };
 
-const fontStack = `"Inter", "Segoe UI", ui-sans-serif, -apple-system, Helvetica, Arial, sans-serif`;
+const fontStack = `"Rubik", "Segoe UI", system-ui, -apple-system, sans-serif`;
 
 for (const [group, tools] of Object.entries(groups)) {
   const icons = [];
@@ -137,7 +137,7 @@ for (const [group, tools] of Object.entries(groups)) {
     <title>${icon.label}</title>
     <rect x="${tileX}" y="${cy}" width="${tile}" height="${tile}" rx="12" fill="#FFFFFF"/>
     <g transform="translate(${tileX + iconOffset} ${cy + iconOffset}) scale(${scale}) translate(${-vx} ${-vy})" fill="${icon.fill}">${icon.inner}</g>
-    <text x="${cx + cellW / 2}" y="${cy + tile + 17}" text-anchor="middle" font-family='${fontStack}' font-size="11" fill="#A9B8CC">${icon.label}</text>
+    <text x="${cx + cellW / 2}" y="${cy + tile + 17}" text-anchor="middle" font-family='${fontStack}' font-size="11" font-weight="500" fill="#A9B8CC">${icon.label}</text>
   </g>`;
     })
     .join("\n");
@@ -150,6 +150,7 @@ ${body}
   writeFileSync(`assets/tools-${group}.svg`, svg, "utf8");
   console.log(`assets/tools-${group}.svg (${width}x${height}, ${icons.length} icons)`);
 }
+
 
 
 

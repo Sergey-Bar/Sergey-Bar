@@ -2,7 +2,7 @@
 
 <img width="100%" src="./assets/hero.svg" alt="Sergey Bar — QA Tech Lead and AI Automation Engineer. I break complex systems before they break in the real world." />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=60A5FA&center=true&vCenter=true&width=860&height=40&lines=Most+teams+test+software.+I+make+sure+it+deserves+to+ship.;Verification+you+can+audit%2C+not+a+green+check+mark.;I+break+complex+systems+before+they+break+in+the+real+world.;Playwright+%C2%B7+pytest+%C2%B7+TypeScript+%C2%B7+C%23" alt="Rotating tagline: most teams test software; I make sure it deserves to ship" />
+<img src="https://readme-typing-svg.demolab.com?font=Rubik&weight=600&size=18&pause=1400&color=60A5FA&center=true&vCenter=true&width=860&height=40&lines=Most+teams+test+software.+I+make+sure+it+deserves+to+ship.;Verification+you+can+audit%2C+not+a+green+check+mark.;I+break+complex+systems+before+they+break+in+the+real+world.;Playwright+%C2%B7+pytest+%C2%B7+TypeScript+%C2%B7+C%23" alt="Rotating tagline: most teams test software; I make sure it deserves to ship" />
 
 **QA Tech Lead & AI Automation Engineer** · Israel · 5 years in QA
 
@@ -152,7 +152,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <details>
 <summary><sub>How this profile is built</sub></summary>
 
-<sub>Hero, metrics, footer and the tool icon strips are hand-built SVGs in <code>assets/</code>; the strips are generated from Devicon, Simple Icons and LobeHub brand marks by <code>scripts/build-toolbox.mjs</code>, with white tiles and labels. Cards: github-readme-stats. Streak: streak-stats. Activity: github-readme-activity-graph (Cloudflare-hosted). Icons: brand marks rendered locally; badges via shields.io. The 3D calendar and snake are regenerated nightly by GitHub Actions in this repository. Numbers are live badges unless stated otherwise.</sub>
+<sub>Hero, metrics, footer and the tool icon strips are hand-built SVGs in <code>assets/</code>; the strips are generated from Devicon, Simple Icons and LobeHub brand marks by <code>scripts/build-toolbox.mjs</code>, with white tiles and labels. Type is Rubik, embedded in each SVG asset. Cards: github-readme-stats. Streak: streak-stats. Activity: github-readme-activity-graph (Cloudflare-hosted). Icons: brand marks rendered locally; badges via shields.io. The 3D calendar and snake are regenerated nightly by GitHub Actions in this repository. Numbers are live badges unless stated otherwise.</sub>
 
 </details>
 
@@ -161,6 +161,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <img width="100%" src="./assets/footer.svg" alt="Quality is a decision. Make it with evidence." />
 
 </div>
+
 
 
 
