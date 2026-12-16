@@ -89,7 +89,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 
 | Period | Role | Impact |
 | :--- | :--- | :--- |
-| 2025&nbsp;–&nbsp;now | **Senior QA Engineer**<br/><sub>Israeli Air Force · civilian contractor</sub> | Sole quality owner on a security-critical, full-stack data platform. Built strategy, coverage, gates and release criteria from zero. |
+| 2025&nbsp;–&nbsp;now | **Senior QA Engineer**<br/><sub>Israeli Air Force </sub> | Sole quality owner on a security-critical, full-stack data platform. Built strategy, coverage, gates and release criteria from zero. |
 | 2025 | **QA Engineer**<br/><sub>Nova</sub> | Semiconductor metrology and process control for tier-1 fabs. RabbitMQ microservices, full defect traceability in Azure DevOps. |
 | 2022&nbsp;–&nbsp;2025 | **QA Tech Lead & Scrum Master**<br/><sub>Teledyne FLIR</sub> | Led 4 QA engineers across 12+ product lines. 4 releases, 0 critical defects, +40% stability, +20% faster triage. |
 | 2021&nbsp;–&nbsp;2022 | **Junior QA Engineer**<br/><sub>Enabley</sub> | First QA hire on a 1M-user platform. Wrote the first test plans, bug standard and REST/GraphQL coverage. |
