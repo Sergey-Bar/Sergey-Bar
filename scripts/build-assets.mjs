@@ -126,7 +126,7 @@ const hero = () => {
 <text x="${x - 4}" y="112" font-size="82" font-weight="700" letter-spacing="-4" fill="${c.ink}">Sergey Bar</text>
 <text x="${x}" y="154" font-size="22" font-weight="600" letter-spacing="-.3" fill="url(#role)">Senior QA Engineer · Test Automation &amp; AI</text>
 <text x="${x}" y="184" font-size="15.5" fill="${c.muted}">Playwright · TypeScript · Python · CI/CD | Defense &amp; Security</text>
-<text font-size="42" font-weight="500" letter-spacing="-1.4" fill="${c.ink}"><tspan x="${x - 1}" y="256">Most teams test software. I</tspan><tspan x="${x - 1}" y="305">make sure it deserves to ship.</tspan></text>
+<text font-size="42" font-weight="500" letter-spacing="-1.4" fill="${c.ink}"><tspan x="${x - 1}" y="256">Most teams test software.</tspan><tspan x="${x - 1}" y="305">I make sure it deserves to ship.</tspan></text>
 <rect x="670" y="83" width="3" height="20" rx="1.5" fill="${c.accent}"/>
 ${steps.map((s, i) => `<text x="688" y="${98 + i * 34}" font-size="13" font-weight="600" fill="${i ? c.muted : c.accent}">0${i + 1}</text><text x="722" y="${98 + i * 34}" font-size="15" font-weight="${i ? 400 : 500}" fill="${i ? c.muted : c.ink}">${s}</text>`).join("\n")}
 <path d="M${x} 348.5H${w - x}" stroke="${c.line}"/>
