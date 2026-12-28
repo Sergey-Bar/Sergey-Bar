@@ -93,7 +93,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 | 2025 | **QA Engineer**<br/><sub>Nova</sub> | Semiconductor metrology and process control for tier-1 fabs. RabbitMQ microservices, full defect traceability in Azure DevOps. |
 | 2024&nbsp;–&nbsp;2025 | **QA Tech Lead & Scrum Master**<br/><sub>Teledyne FLIR</sub> | Led 4 QA engineers across 12+ product lines. 4 releases, 0 critical defects, +20% faster triage. |
 | 2022&nbsp;–&nbsp;2024 | **QA Engineer**<br/><sub>Teledyne FLIR</sub> | Root-caused a critical memory leak: +40% stability and performance. |
-| 2021&nbsp;–&nbsp;2022 | **Junior QA Engineer**<br/><sub>Enabley</sub> | QA engineer on a 1M-user platform. Wrote test plans, bug standard and REST/GraphQL coverage. |
+| 2021&nbsp;–&nbsp;2022 | **Junior QA Engineer**<br/><sub>Enabley</sub> | QA engineer on a 1M-user platform. Wrote test plans, bug standard and REST API coverage. |
 
 <p align="center"><sub><b>Languages</b> Hebrew (native) · English (fluent) · Russian (conversational) &nbsp;·&nbsp; <b>Education</b> QA Engineering (SVCollege) · Project Management (Elevation)</sub></p>
 
