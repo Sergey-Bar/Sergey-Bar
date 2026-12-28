@@ -14,10 +14,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Mona+Sans&weight=600&size=18&pause=1400&color=4493F8&center=true&vCenter=true&width=860&height=40&lines=Verification+you+can+audit%2C+not+a+green+check+mark.;I+break+complex+systems+before+they+break+in+the+real+world.;Playwright+%C2%B7+pytest+%C2%B7+TypeScript+%C2%B7+C%23" alt="Rotating tagline: verification you can audit, not a green check mark" />
 </picture>
 
-**Senior QA Engineer · Test Automation & AI** · Israel · 5 years in QA
-
-From the first test strategy to the final release gate — defence, semiconductor metrology, and enterprise security.
-
 <br/>
 
 <a href="https://www.linkedin.com/in/sergeybar"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" /><img height="36" src="./assets/link-linkedin-dark.svg" alt="LinkedIn" /></picture></a>
@@ -27,11 +23,11 @@ From the first test strategy to the final release gate — defence, semiconducto
 
 <br/>
 
-<a href="#by-the-numbers"><b>Proof</b></a> &nbsp;·&nbsp; <a href="#shipped"><b>Shipped</b></a> &nbsp;·&nbsp; <a href="#track-record"><b>Track record</b></a> &nbsp;·&nbsp; <a href="#toolbox"><b>Toolbox</b></a> &nbsp;·&nbsp; <a href="#github-measured"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="#right-now"><b>Right now</b></a>
+<a href="#by-the-numbers"><b>Proof</b></a> &nbsp;·&nbsp; <a href="#shipped"><b>Shipped</b></a> &nbsp;·&nbsp; <a href="#merged-upstream"><b>Upstream</b></a> &nbsp;·&nbsp; <a href="#track-record"><b>Track record</b></a> &nbsp;·&nbsp; <a href="#toolbox"><b>Toolbox</b></a> &nbsp;·&nbsp; <a href="#github-measured"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="#right-now"><b>Right now</b></a>
 
 </div>
 
-Five years of QA across defence, semiconductor metrology, and enterprise security. I have built quality from zero, shipped four major releases with zero critical production defects, and now build the tools that make verification auditable: **[Mjölnir](https://github.com/Sergey-Bar/Mjolnir)** for test trust and **[Lupin](https://github.com/Sergey-Bar/Lupin)** for release truth.
+Five years of QA across defense, semiconductor metrology, and enterprise security. I have built quality from zero, shipped four major releases with zero critical production defects, and now build the tools that make verification auditable: **[Mjölnir](https://github.com/Sergey-Bar/Mjolnir)** for test trust and **[Lupin](https://github.com/Sergey-Bar/Lupin)** for release truth.
 
 ## By the numbers
 
@@ -70,7 +66,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
       <p>
         <a href="https://github.com/Sergey-Bar/Lupin/releases"><img src="https://img.shields.io/github/v/release/Sergey-Bar/Lupin?style=flat-square&labelColor=30363D&color=1F6FEB&logo=github&logoColor=FFFFFF" alt="latest release" /></a>
         <a href="https://sergey-bar.github.io/Lupin/"><img src="https://img.shields.io/badge/docs-site-1F6FEB?style=flat-square&labelColor=30363D&logo=readthedocs&logoColor=FFFFFF" alt="documentation" /></a>
-        <a href="https://github.com/Sergey-Bar/Lupin/blob/main/LICENSE"><img src="https://img.shields.io/badge/licence-MIT-1F6FEB?style=flat-square&labelColor=30363D" alt="MIT licence" /></a>
+        <a href="https://github.com/Sergey-Bar/Lupin/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-1F6FEB?style=flat-square&labelColor=30363D" alt="MIT license" /></a>
       </p>
     </td>
   </tr>
@@ -90,7 +86,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
     <td width="50%" valign="top">
       <sub><b>04 · THE FULL RECORD</b></sub>
       <h3>Case studies &amp; references</h3>
-      <p><b>Sourced, not summarised</b></p>
+      <p><b>Sourced, not summarized</b></p>
       <p>Two cases from opposite ends of the job: quality from zero on a security-critical platform, and a 40% stability win on a $30M video platform. Fifteen recommendations from managers and engineers, transcribed as written.</p>
       <p><code>Case studies</code> <code>Recommendations</code> <code>CV on request</code></p>
       <p>
@@ -100,6 +96,18 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
     </td>
   </tr>
 </table>
+
+## Merged upstream
+
+Pull requests accepted into projects I don't own.
+
+| Kind | What changed |
+| :--- | :--- |
+| **Fixes** | Parser crash on an empty secrets block, [daniel-b92/bruno-vs-code-extension#542](https://github.com/daniel-b92/bruno-vs-code-extension/pull/542) · IndexedDB transactions that never settled on abort, [koala73/worldmonitor#12693](https://github.com/koala73/worldmonitor/pull/12693) |
+| **Tests** | Slider preview read once per frame, [neomjs/neo#24258](https://github.com/neomjs/neo/pull/24258) · `set -e` regression coverage, [FootprintAI/Containarium#4276](https://github.com/FootprintAI/Containarium/pull/4276) |
+| **Docs** | Broken links and anchors: [microsoft/onnxruntime#34642](https://github.com/microsoft/onnxruntime/pull/34642) · [huggingface/accelerate#4652](https://github.com/huggingface/accelerate/pull/4652) · [pydantic/pydantic#14562](https://github.com/pydantic/pydantic/pull/14562) · [deepspeedai/DeepSpeed#9351](https://github.com/deepspeedai/DeepSpeed/pull/9351) |
+
+<p align="center"><sub><a href="https://github.com/search?q=author%3ASergey-Bar+is%3Apr+is%3Amerged+-user%3ASergey-Bar&type=pullrequests">See every merged pull request</a></sub></p>
 
 ## Track record
 
@@ -127,34 +135,10 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 
 <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Sergey-Bar&border_radius=12&background=FFFFFF&border=D1D9E0&stroke=D1D9E0&ring=1A7F37&fire=1A7F37&currStreakNum=1F2328&currStreakLabel=1A7F37&sideNums=1F2328&sideLabels=59636E&dates=59636E" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Sergey-Bar&border_radius=12&background=0D1117&border=3D444D&stroke=3D444D&ring=3FB950&fire=3FB950&currStreakNum=F0F6FC&currStreakLabel=3FB950&sideNums=F0F6FC&sideLabels=9198A1&dates=9198A1" />
-  <img src="https://streak-stats.demolab.com?user=Sergey-Bar&border_radius=12&background=0D1117&border=3D444D&stroke=3D444D&ring=3FB950&fire=3FB950&currStreakNum=F0F6FC&currStreakLabel=3FB950&sideNums=F0F6FC&sideLabels=9198A1&dates=9198A1" alt="Contribution streak" />
-</picture>
-</p>
-
-<p align="center">
-  <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sergey-Bar&area=true&hide_border=true&radius=12&custom_title=Contribution%20activity&bg_color=FFFFFF&color=59636E&title_color=1F2328&line=2DA44E&point=116329&area_color=2DA44E" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sergey-Bar&area=true&hide_border=true&radius=12&custom_title=Contribution%20activity&bg_color=0D1117&color=9198A1&title_color=F0F6FC&line=2EA043&point=56D364&area_color=2EA043" />
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sergey-Bar&area=true&hide_border=true&radius=12&custom_title=Contribution%20activity&bg_color=0D1117&color=9198A1&title_color=F0F6FC&line=2EA043&point=56D364&area_color=2EA043" alt="Contribution activity over the last 12 months" />
-</picture>
-</p>
-
-<p align="center">
-  <picture>
   <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-github-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-github-dark.svg" />
   <img width="100%" src="./profile-3d-contrib/profile-github-dark.svg" alt="3D contribution calendar" />
 </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sergey-Bar/Sergey-Bar/output/snake.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sergey-Bar/Sergey-Bar/output/snake-dark.svg" />
-    <img alt="Snake animation crossing the contribution graph" src="https://raw.githubusercontent.com/Sergey-Bar/Sergey-Bar/output/snake-dark.svg" />
-  </picture>
 </p>
 
 <p align="center"><sub>Public contributions only; private work is counted where GitHub exposes it.</sub></p>
@@ -175,7 +159,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <details>
 <summary><sub>How this profile is built</sub></summary>
 
-<sub>Every panel, tool pill and link button is an SVG in <code>assets/</code>, drawn by <code>scripts/build-assets.mjs</code> in GitHub's own colours and typeface (Mona Sans, embedded). Each comes in dark and light and follows the reader's GitHub theme. Tool icons come from Devicon, Simple Icons and LobeHub. Streak: streak-stats. Activity: github-readme-activity-graph (Cloudflare-hosted). Badges: shields.io. The 3D calendar and snake are regenerated nightly by GitHub Actions in this repository. The language ring is redrawn by <code>scripts/style-calendar.mjs</code>. Numbers are live badges unless stated otherwise.</sub>
+<sub>Every panel, tool pill and link button is an SVG in <code>assets/</code>, drawn by <code>scripts/build-assets.mjs</code> in GitHub's own colours and typeface (Mona Sans, embedded). Each comes in dark and light and follows the reader's GitHub theme. Tool icons come from Devicon, Simple Icons and LobeHub. Badges: shields.io. The 3D calendar is regenerated nightly by GitHub Actions in this repository. The language ring is redrawn by <code>scripts/style-calendar.mjs</code>. Numbers are live badges unless stated otherwise.</sub>
 
 </details>
 
