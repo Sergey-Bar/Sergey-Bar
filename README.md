@@ -1,10 +1,10 @@
 ﻿<div align="center">
 
-<img width="100%" src="./assets/hero.svg" alt="Sergey Bar — QA Tech Lead and AI Automation Engineer. I break complex systems before they break in the real world." />
+<img width="100%" src="./assets/hero.svg" alt="Sergey Bar — Senior QA Engineer, Test Automation and AI. I break complex systems before they break in the real world." />
 
 <img src="https://readme-typing-svg.demolab.com?font=Rubik&weight=600&size=18&pause=1400&color=60A5FA&center=true&vCenter=true&width=860&height=40&lines=Most+teams+test+software.+I+make+sure+it+deserves+to+ship.;Verification+you+can+audit%2C+not+a+green+check+mark.;I+break+complex+systems+before+they+break+in+the+real+world.;Playwright+%C2%B7+pytest+%C2%B7+TypeScript+%C2%B7+C%23" alt="Rotating tagline: most teams test software; I make sure it deserves to ship" />
 
-**QA Tech Lead & AI Automation Engineer** · Israel · 5 years in QA
+**Senior QA Engineer · Test Automation & AI** · Israel · 5 years in QA
 
 From the first test strategy to the final release gate — defence, semiconductor metrology, and enterprise security.
 
@@ -25,7 +25,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 
 ## By the numbers
 
-<p align="center"><img width="100%" src="./assets/metrics.svg" alt="5 years in software QA; 4 major releases with 0 critical defects; first QA hire twice; +40% stability after root cause; +20% faster triage; 14 LinkedIn recommendations" /></p>
+<p align="center"><img width="100%" src="./assets/metrics.svg" alt="5 years in software QA; 4 major releases with 0 critical defects; first QA hire twice; +40% stability after root cause; +20% faster triage; 15 LinkedIn recommendations" /></p>
 
 <p align="center"><sub>Every number is sourced from the full record on my <a href="https://sergey-bar.github.io/">portfolio</a>. No rounded-up claims.</sub></p>
 
@@ -75,7 +75,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
       <sub><b>04 · THE FULL RECORD</b></sub>
       <h3>Case studies &amp; references</h3>
       <p><b>Sourced, not summarised</b></p>
-      <p>Two cases from opposite ends of the job: quality from zero on a security-critical platform, and a 40% stability win on a $30M video platform. Fourteen recommendations from managers and engineers, transcribed as written.</p>
+      <p>Two cases from opposite ends of the job: quality from zero on a security-critical platform, and a 40% stability win on a $30M video platform. Fifteen recommendations from managers and engineers, transcribed as written.</p>
       <p><code>Case studies</code> <code>Recommendations</code> <code>CV on request</code></p>
       <p>
         <a href="https://sergey-bar.github.io/"><img src="https://img.shields.io/static/v1?label=PORTFOLIO&message=the%20full%20record&color=2563EB&labelColor=070C16&style=flat-square" alt="Portfolio" /></a>
@@ -91,7 +91,8 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 | :--- | :--- | :--- |
 | 2025&nbsp;–&nbsp;now | **Senior QA Engineer**<br/><sub>Israeli Air Force</sub> | Sole quality owner on a security-critical, full-stack data platform. Built strategy, coverage, gates and release criteria from zero. |
 | 2025 | **QA Engineer**<br/><sub>Nova</sub> | Semiconductor metrology and process control for tier-1 fabs. RabbitMQ microservices, full defect traceability in Azure DevOps. |
-| 2022&nbsp;–&nbsp;2025 | **QA Tech Lead & Scrum Master**<br/><sub>Teledyne FLIR</sub> | Led 4 QA engineers across 12+ product lines. 4 releases, 0 critical defects, +40% stability, +20% faster triage. |
+| 2024&nbsp;–&nbsp;2025 | **QA Tech Lead & Scrum Master**<br/><sub>Teledyne FLIR</sub> | Led 4 QA engineers across 12+ product lines. 4 releases, 0 critical defects, +20% faster triage. |
+| 2022&nbsp;–&nbsp;2024 | **QA Engineer**<br/><sub>Teledyne FLIR</sub> | Root-caused a critical memory leak: +40% stability and performance. |
 | 2021&nbsp;–&nbsp;2022 | **Junior QA Engineer**<br/><sub>Enabley</sub> | First QA hire on a 1M-user platform. Wrote the first test plans, bug standard and REST/GraphQL coverage. |
 
 <p align="center"><sub><b>Languages</b> Hebrew (native) · English (fluent) · Russian (conversational) &nbsp;·&nbsp; <b>Education</b> QA Engineering (SVCollege) · Project Management (Elevation)</sub></p>
@@ -141,7 +142,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <table align="center">
   <tr>
     <td align="center" width="50%"><sub><b>NOW</b></sub><br/>Quality owner on a security-critical platform</td>
-    <td align="center" width="50%"><sub><b>BUILDING</b></sub><br/>Mjölnir v7 · Lupin v5</td>
+    <td align="center" width="50%"><sub><b>BUILDING</b></sub><br/>Mjölnir v7 · Lupin v7</td>
   </tr>
   <tr>
     <td align="center" width="50%"><sub><b>OPEN TO</b></sub><br/>QA leadership · product management</td>
