@@ -21,11 +21,11 @@ From the first test strategy to the final release gate — defence, semiconducto
 
 </div>
 
-Five years of QA across defence, semiconductor metrology, and enterprise security. I have built quality from zero twice, shipped four major releases with zero critical production defects, and now build the tools that make verification auditable: **[Mjölnir](https://github.com/Sergey-Bar/Mjolnir)** for test trust and **[Lupin](https://github.com/Sergey-Bar/Lupin)** for release truth.
+Five years of QA across defence, semiconductor metrology, and enterprise security. I have built quality from zero, shipped four major releases with zero critical production defects, and now build the tools that make verification auditable: **[Mjölnir](https://github.com/Sergey-Bar/Mjolnir)** for test trust and **[Lupin](https://github.com/Sergey-Bar/Lupin)** for release truth.
 
 ## By the numbers
 
-<p align="center"><img width="100%" src="./assets/metrics.svg" alt="5 years in software QA; 4 major releases with 0 critical defects; first QA hire twice; +40% stability after root cause; +20% faster triage; 15 LinkedIn recommendations" /></p>
+<p align="center"><img width="100%" src="./assets/metrics.svg" alt="5 years in software QA; 4 major releases with 0 critical defects; led 4 QA engineers; +40% stability after root cause; +20% faster triage; 15 LinkedIn recommendations" /></p>
 
 <p align="center"><sub>Every number is sourced from the full record on my <a href="https://sergey-bar.github.io/">portfolio</a>. No rounded-up claims.</sub></p>
 
@@ -93,7 +93,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 | 2025 | **QA Engineer**<br/><sub>Nova</sub> | Semiconductor metrology and process control for tier-1 fabs. RabbitMQ microservices, full defect traceability in Azure DevOps. |
 | 2024&nbsp;–&nbsp;2025 | **QA Tech Lead & Scrum Master**<br/><sub>Teledyne FLIR</sub> | Led 4 QA engineers across 12+ product lines. 4 releases, 0 critical defects, +20% faster triage. |
 | 2022&nbsp;–&nbsp;2024 | **QA Engineer**<br/><sub>Teledyne FLIR</sub> | Root-caused a critical memory leak: +40% stability and performance. |
-| 2021&nbsp;–&nbsp;2022 | **Junior QA Engineer**<br/><sub>Enabley</sub> | First QA hire on a 1M-user platform. Wrote the first test plans, bug standard and REST/GraphQL coverage. |
+| 2021&nbsp;–&nbsp;2022 | **Junior QA Engineer**<br/><sub>Enabley</sub> | QA engineer on a 1M-user platform. Wrote test plans, bug standard and REST/GraphQL coverage. |
 
 <p align="center"><sub><b>Languages</b> Hebrew (native) · English (fluent) · Russian (conversational) &nbsp;·&nbsp; <b>Education</b> QA Engineering (SVCollege) · Project Management (Elevation)</sub></p>
 
