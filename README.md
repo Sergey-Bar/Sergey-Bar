@@ -175,7 +175,7 @@ Five years of QA across defence, semiconductor metrology, and enterprise securit
 <details>
 <summary><sub>How this profile is built</sub></summary>
 
-<sub>Every panel, tool pill and link button is an SVG in <code>assets/</code>, drawn by <code>scripts/build-assets.mjs</code> in GitHub's own colours and typeface (Mona Sans, embedded). Each comes in dark and light and follows the reader's GitHub theme. Tool icons come from Devicon, Simple Icons and LobeHub. Streak: streak-stats. Activity: github-readme-activity-graph (Cloudflare-hosted). Badges: shields.io. The 3D calendar and snake are regenerated nightly by GitHub Actions in this repository. Numbers are live badges unless stated otherwise.</sub>
+<sub>Every panel, tool pill and link button is an SVG in <code>assets/</code>, drawn by <code>scripts/build-assets.mjs</code> in GitHub's own colours and typeface (Mona Sans, embedded). Each comes in dark and light and follows the reader's GitHub theme. Tool icons come from Devicon, Simple Icons and LobeHub. Streak: streak-stats. Activity: github-readme-activity-graph (Cloudflare-hosted). Badges: shields.io. The 3D calendar and snake are regenerated nightly by GitHub Actions in this repository. The language ring is redrawn by <code>scripts/style-calendar.mjs</code>. Numbers are live badges unless stated otherwise.</sub>
 
 </details>
 
