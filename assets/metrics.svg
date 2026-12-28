@@ -1,5 +1,5 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="272" viewBox="0 0 1280 272" role="img" aria-labelledby="metricsTitle">
-  <title id="metricsTitle">By the numbers: 5 years in software QA, 4 major releases with zero critical defects, first QA hire twice, 40 percent stability gain, 20 percent faster triage, 15 LinkedIn recommendations</title>
+  <title id="metricsTitle">By the numbers: 5 years in software QA, 4 major releases with zero critical defects, led 4 QA engineers, 40 percent stability gain, 20 percent faster triage, 15 LinkedIn recommendations</title>
   <defs>
     <linearGradient id="mBg" x1="0" y1="0" x2="1280" y2="272" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#080D18"/>
@@ -52,8 +52,8 @@
   <g>
     <rect x="856" y="24" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.07"/>
     <rect x="876" y="48" width="2.5" height="58" rx="1.25" fill="url(#b3)"/>
-    <text x="896" y="66" class="mono lbl">FIRST QA HIRE</text>
-    <text x="894" y="108" class="val">2×</text>
+    <text x="896" y="66" class="mono lbl">QA ENGINEERS LED</text>
+    <text x="894" y="108" class="val">4</text>
   </g>
   <g>
     <rect x="24" y="142" width="400" height="106" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.07"/>
