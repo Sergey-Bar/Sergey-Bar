@@ -20,6 +20,9 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: scripts/3d-contrib.json
 
+      - name: Redraw the language chart
+        run: node scripts/style-calendar.mjs
+
       - name: Commit generated calendar
         run: |
           git config user.name "github-actions[bot]"
