@@ -1,17 +1,36 @@
-{
-  "type": "normal",
-  "fileName": "profile-light.svg",
-  "backgroundColor": "#f5f7fb",
-  "foregroundColor": "#121824",
-  "strongColor": "#0053b4",
-  "weakColor": "#6b7688",
-  "radarColor": "#2d8cff",
-  "growingAnimation": true,
-  "contribColors": [
-    "#dfe6f2",
-    "#a9cdfb",
-    "#66a8fb",
-    "#2d8cff",
-    "#0053b4"
-  ]
-}
+[
+  {
+    "type": "normal",
+    "growingAnimation": true,
+    "fileName": "profile-github-dark.svg",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#f0f6fc",
+    "strongColor": "#3fb950",
+    "weakColor": "#9198a1",
+    "radarColor": "#4493f8",
+    "contribColors": [
+      "#212830",
+      "#0a5a28",
+      "#238636",
+      "#2ea043",
+      "#56d364"
+    ]
+  },
+  {
+    "type": "normal",
+    "growingAnimation": true,
+    "fileName": "profile-github-light.svg",
+    "backgroundColor": "#ffffff",
+    "foregroundColor": "#1f2328",
+    "strongColor": "#1a7f37",
+    "weakColor": "#59636e",
+    "radarColor": "#0969da",
+    "contribColors": [
+      "#eff2f5",
+      "#aceebb",
+      "#4ac26b",
+      "#2da44e",
+      "#116329"
+    ]
+  }
+]
